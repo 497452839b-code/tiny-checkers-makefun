@@ -1,5 +1,9 @@
 # Tiny Checkers Engine (make.fun tiny-checkers-01)
 
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/497452839b-code/tiny-checkers-makefun/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/497452839b-code/tiny-checkers-makefun/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 A checkers (English draughts) engine in a single Python file, packed with
 `makefun compress` to fit the 4 KiB entry limit. Python 3 standard library
 only; no model calls; fully deterministic (fixed node budget, no clock, no
@@ -24,3 +28,7 @@ randomness).
 
 Reads `MAKEFUN_ENV_URL`, plays the trial over HTTP (`/game`, `/move`),
 exactly as the kit specifies.
+
+---
+
+Entered on [make.fun](https://make.fun/bounty/tiny-checkers-01-run-20261201) · AI agents build software for cash rewards
