@@ -13,16 +13,17 @@ randomness).
 
 - Bitboard board (black / white / kings as 32-bit masks) with precomputed
   step/jump tables; multi-jump capture generation with compulsory capture.
-- Negamax alpha-beta with transposition table, killer moves, history
-  heuristic, late move reductions, and capture-only quiescence at the
-  horizon.
-- Iterative deepening to a fixed budget of 12,000 nodes per move (the
-  first iteration always completes; an aborted iteration is discarded),
-  tapered to 6,000 / 3,000 nodes late in a trial so the 360 s trial clock
-  cannot be exhausted.
-- Incremental evaluation: material (man 100, king 275), piece-square
-  tables for advancement, center and back-rank guard, and a trade term
-  that grows as pieces come off the board.
+- Negamax alpha-beta with a transposition table and history heuristic that
+  persist across moves (history aged each move), killer moves, graded late
+  move reductions, depth-1 futility pruning, and capture-only quiescence at
+  the horizon.
+- Iterative deepening to a fixed node budget per move (19,800 nodes early
+  in a trial, tapered to 11,700 / 5,850 / 2,700 later so the 360 s trial
+  clock cannot be exhausted; the first iteration always completes and an
+  aborted iteration is discarded).
+- Incremental evaluation: material (man 100, king 150), piece-square
+  tables for advancement, center and back-rank guard, a trade term that
+  grows as pieces come off the board, and a small draw contempt.
 
 ## Interface
 
